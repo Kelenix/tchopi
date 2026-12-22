@@ -1,4 +1,21 @@
-# Tchopi — livraison de repas et de colis (Abidjan)
+# Tchopi
+
+**Les restaurants et maquis d'Abidjan, livrés à la porte.** → [tchopi.com](https://tchopi.com)
+
+![Restaurants sur Tchopi](docs/captures/restaurants.jpg)
+
+Tchopi réunit clients, restaurants et livreurs autour d'une même commande, avec les moyens de paiement utilisés en Côte d'Ivoire : espèces, Mobile Money ou carte.
+
+- **Client** : choisir un restaurant ouvert, payer, suivre le livreur en direct sur la carte.
+- **Restaurant** : recevoir les commandes, gérer la carte et suivre les ventes.
+- **Livreur** : accepter les courses proches ; un code à 4 chiffres confirme la remise.
+- **Administrateur** : valider les comptes et piloter la plateforme.
+
+![Suivi du livreur](docs/captures/suivi-livraison.jpg)
+
+**Technologies** : Flutter, Riverpod, Supabase (PostgreSQL, RLS), Docker, GitHub Actions, VPS. Version web : [tchopi-web](https://github.com/Kelenix/tchopi-web).
+
+## Contenu du dépôt
 
 Une application Flutter (un espace par rôle) et un back-end Supabase en ligne :
 
@@ -93,3 +110,7 @@ packages/core/lib/
 - L'app ne contient que l'URL et la clé publique `anon` de Supabase ; toute règle d'accès est appliquée par la base (RLS).
 - La session est stockée dans le Keystore Android / Keychain iOS.
 - HTTP en clair autorisé uniquement dans les builds de débogage (Supabase local) ; serveur en ligne en HTTPS.
+
+## Licence
+
+© 2026 Djouaka Kelefack Lionel (Kelenix). Tous droits réservés, voir [LICENSE](LICENSE).
